@@ -3,9 +3,10 @@
 
 ## Overview
 This document describes the full architecture and user flows for a **service booking marketplace app** similar to:
-- Urban Company
-- Mrsool Services
-- Careem Services
+- najdah Company
+- raha Services
+- mueen Services
+- saed-services
 
 The system includes:
 - User mobile app
